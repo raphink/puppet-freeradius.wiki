@@ -1,6 +1,10 @@
 # Introduction
 
-In order to test this module you will need to following installing
+In order to test this module you will need to following installing. 
+
+Personally I like to use vagrant. So optionally you can create a vagrant box and get up and running really quickly with the following. 
+
+`vagrant init kikitux/oracle7; vagrant up --provider virtualbox; vagrant ssh`
 
 
 `yum install gcc gcc-devel ruby-devel zlib-devel libxml2-devel libxslt-devel  make patch  g++ ruby-gems -y`
