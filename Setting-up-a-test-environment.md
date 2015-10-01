@@ -7,7 +7,7 @@ Personally I like to use vagrant. So optionally you can create a vagrant box and
 `vagrant init kikitux/oracle7; vagrant up --provider virtualbox; vagrant ssh`
 
 
-`yum install gcc gcc-devel ruby-devel zlib-devel libxml2-devel libxslt-devel  make patch  g++ ruby-gems -y`
+`yum install gcc gcc-devel ruby-devel zlib-devel libxml2-devel libxslt-devel  make patch  g++ ruby-gems git -y`
 
 
 `gem install bundler`
